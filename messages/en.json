@@ -185,6 +185,18 @@
       "idleHint": "Pick a family and technical criteria - the Dakar catalog opens already filtered.",
       "activeHint": "Selected filters will be applied directly on the Products page.",
       "liveBadge": "Live catalog · Dakar",
+      "mobileTitle": "Filter stock",
+      "mobileSubtitle": "Type, diameter, pressure, material",
+      "mobileOpenCta": "Open stock filters",
+      "sheetTitle": "Filter stock",
+      "sheetDescription": "Choose your criteria, then confirm to open the catalog.",
+      "resetCta": "Clear all",
+      "applyCta": "View stock",
+      "closeSheet": "Close filters",
+      "familyShortLabel": "Equipment type",
+      "dnShortLabel": "Diameter",
+      "pressureShortLabel": "Pressure",
+      "materialShortLabel": "Material",
       "familyOptions": {
         "all": "All families"
       },
@@ -825,6 +837,8 @@
     "ctaDescription": "Quotes, counter visit or technical question - our Bopp team is here to help.",
     "ctaContact": "Contact & directions",
     "ctaCatalog": "Browse catalog",
+    "heroContactCta": "Contact us",
+    "heroCatalogCta": "View catalog",
     "referencesTitle": "Our references"
   },
   "Contact": {
@@ -834,6 +848,7 @@
     "eyebrow": "Dakar agency",
     "title": "Contact & SDMI depot",
     "description": "Bopp trade counter, quotes within 24 h and technical support for valves, piping and industrial process.",
+    "heroImageAlt": "Fire protection piping and industrial valves - SDMI Dakar agency",
     "depotTitle": "Depot address",
     "phoneTitle": "Phone & email",
     "hoursTitle": "Opening hours",
@@ -865,7 +880,8 @@
     ],
     "commercialNote": "Target commercial response within one business day for complete requests.",
     "quoteCta": "Request a quote",
-    "whatsappCta": "WhatsApp Pro"
+    "whatsappCta": "WhatsApp Pro",
+    "heroCallCta": "Call the agency"
   },
   "StaticPages": {
     "documentation": {

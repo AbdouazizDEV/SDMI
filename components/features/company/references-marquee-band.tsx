@@ -25,7 +25,7 @@ export async function ReferencesMarqueeBand({
 
   return (
     <section
-      className="border-border/80 -mx-4 border-y bg-gradient-to-b from-background via-muted/20 to-background py-10 lg:-mx-6 lg:py-12"
+      className="border-border/80 border-y bg-gradient-to-b from-background via-muted/20 to-background py-10 lg:py-12"
       aria-labelledby="references-marquee-heading"
     >
       <div className="mx-auto mb-6 max-w-7xl px-4 lg:mb-8 lg:px-6">

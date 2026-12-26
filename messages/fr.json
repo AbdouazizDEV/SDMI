@@ -185,6 +185,18 @@
       "idleHint": "Choisissez une famille et des critères techniques - le catalogue Dakar s’ouvre déjà filtré.",
       "activeHint": "Les filtres sélectionnés seront appliqués directement sur la page Produits.",
       "liveBadge": "Catalogue live · Dakar",
+      "mobileTitle": "Filtrer le stock",
+      "mobileSubtitle": "Type, diamètre, pression, matière",
+      "mobileOpenCta": "Ouvrir les filtres de stock",
+      "sheetTitle": "Filtrer le stock",
+      "sheetDescription": "Choisissez vos critères, puis validez pour ouvrir le catalogue.",
+      "resetCta": "Tout effacer",
+      "applyCta": "Voir le stock",
+      "closeSheet": "Fermer les filtres",
+      "familyShortLabel": "Type de matériel",
+      "dnShortLabel": "Diamètre",
+      "pressureShortLabel": "Pression",
+      "materialShortLabel": "Matière",
       "familyOptions": {
         "all": "Toutes familles"
       },
@@ -825,6 +837,8 @@
     "ctaDescription": "Devis, visite comptoir ou question technique - notre équipe à Bopp vous répond.",
     "ctaContact": "Contact & plan d'accès",
     "ctaCatalog": "Parcourir le catalogue",
+    "heroContactCta": "Nous contacter",
+    "heroCatalogCta": "Voir le catalogue",
     "referencesTitle": "Nos références"
   },
   "Contact": {
@@ -834,6 +848,7 @@
     "eyebrow": "Agence Dakar",
     "title": "Contact & dépôt SDMI",
     "description": "Comptoir pro à Bopp, devis sous 24 h et support technique pour vos projets robinetterie, tuyauterie et process industriel.",
+    "heroImageAlt": "Réseau incendie et robinetterie industrielle - agence SDMI Dakar",
     "depotTitle": "Adresse du dépôt",
     "phoneTitle": "Téléphone & e-mail",
     "hoursTitle": "Horaires d'ouverture",
@@ -865,7 +880,8 @@
     ],
     "commercialNote": "Réponse commerciale visée sous 24 h ouvrées pour les demandes complètes.",
     "quoteCta": "Demander un devis",
-    "whatsappCta": "WhatsApp Pro"
+    "whatsappCta": "WhatsApp Pro",
+    "heroCallCta": "Appeler l'agence"
   },
   "StaticPages": {
     "documentation": {
