@@ -125,8 +125,8 @@ export function HomeHeroExperience({
         </div>
 
         <div className="relative z-[2] border-t border-white/10 bg-gradient-to-b from-primary/90 via-primary/95 to-[color-mix(in_srgb,var(--primary)_92%,black)] backdrop-blur-md">
-          <div className="mx-auto max-w-7xl px-4 py-5 lg:px-6 lg:py-6">
-            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <div className="mx-auto max-w-7xl px-4 py-3 lg:px-6 lg:py-6">
+            <div className="mb-4 hidden flex-wrap items-center justify-between gap-3 lg:flex">
               <p className="text-cta inline-flex items-center gap-2 text-xs font-bold tracking-[0.16em] uppercase lg:text-sm">
                 <span className="bg-cta/15 ring-cta/25 inline-flex size-8 items-center justify-center rounded-sm ring-1">
                   <SlidersHorizontalIcon aria-hidden className="size-4" />
